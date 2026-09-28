@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "476d35de0d378ed762e88658",
+  "owner": "pbgkqv",
+  "repo": "page-9c746983cff2682ac374161a",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9c746983cff2682ac374161a",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "646babfcdf0f08437311c85639f619304b68a48ed3499feb990e1c9f00e709d5",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络是专业的网络加速服务，提供高速VPN线路和流媒体解锁支持。多种套餐可选，立即下载客户端开启加速之旅。",
+          "AI_DESCRIPTION": "44F网络是专业的网络加速服务，提供高速VPN线路和流媒体解锁支持。多种套餐可选，立即下载客户端开启加速之旅。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --warm-white: #f8f4f0;\n            --coral: #ff6f61;\n            --dark: #2c2c2c;\n            --light: #ffffff;\n        }\n        body {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background: var(--warm-white);\n            color: var(--dark);\n            line-height: 1.6;\n        }\n        header {\n            background: var(--light);\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n        }\n        nav {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 1rem 2rem;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n        .brand {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: var(--coral);\n            text-decoration: none;\n        }\n        ul {\n            display: flex;\n            gap: 2rem;\n            list-style: none;\n            padding: 0;\n            margin: 0;\n        }\n        a {\n            color: var(--dark);\n            text-decoration: none;\n            font-size: 1rem;\n        }\n        a:hover {\n            color: var(--coral);\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 2rem;\n        }\n        .hero {\n            text-align: center;\n            padding: 5rem 0 3rem;\n            background: linear-gradient(to bottom, var(--warm-white), #fff);\n        }\n        .hero h1 {\n            font-size: 3.5rem;\n            margin: 0 0 1rem;\n            color: var(--dark);\n        }\n        .hero p {\n            font-size: 1.5rem;\n            margin: 0 0 2rem;\n            max-width: 800px;\n            margin-left: auto;\n            margin-right: auto;\n        }\n        section {\n            margin-bottom: 4rem;\n        }\n        h2 {\n            font-size: 2rem;\n            margin-bottom: 1.5rem;\n            color: var(--dark);\n            border-bottom: 2px solid #eee;\n            padding-bottom: 0.5rem;\n        }\n        p {\n            font-size: 1.1rem;\n            margin-bottom: 1rem;\n        }\n        .plans {\n            background: var(--light);\n            padding: 2rem;\n            border-radius: 8px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\n        }\n        .faq {\n            background: var(--light);\n            padding: 2rem;\n            border-radius: 8px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\n        }\n        details {\n            margin-bottom: 1rem;\n            border: 1px solid #eee;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 1rem 1.25rem;\n            background: var(--warm-white);\n            font-weight: bold;\n            cursor: pointer;\n            font-size: 1.1rem;\n        }\n        summary::-webkit-details-marker {\n            color: var(--coral);\n        }\n        .summary {\n            padding: 1rem 1.25rem;\n            background: var(--warm-white);\n            font-weight: bold;\n        }\n        footer {\n            text-align: center;\n            padding: 2rem 0;\n            background: #f0e9e0;\n            color: #666;\n        }\n        @media (max-width: 768px) {\n            .hero h1 {\n                font-size: 2.8rem;\n            }\n            nav ul {\n                gap: 1.5rem;\n            }\n            .hero p {\n                font-size: 1.3rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <nav>\n            <a href=\"#\" class=\"brand\">44F网络</a>\n            <ul>\n                <li><a href=\"#intro\">简介</a></li>\n                <li><a href=\"#plans\">套餐对比</a></li>\n                <li><a href=\"#faq\">FAQ</a></li>\n            </ul>\n        </nav>\n    </header>\n    <main>\n        <section class=\"hero\">\n            <h1>44F网络</h1>\n            <p>专业高速网络加速器<br>解锁流媒体，畅享全球内容</p>\n            <div></div>\n        </section>\n        <section id=\"intro\">\n            <h2>品牌简介</h2>\n            <p>44F网络是一款专注于提供高速稳定网络加速服务的品牌。我们采用先进技术，为用户带来流畅的网络体验。无论日常办公、家庭娱乐还是游戏加速，都能满足您的需求。</p>\n        </section>\n        <section id=\"usage\">\n            <h2>使用场景</h2>\n            <p>44F网络适用于多种场景，包括家庭多人在线、远程办公、以及需要解锁流媒体的场景。帮助您轻松突破地域限制，畅享优质网络内容。</p>\n        </section>\n        <section id=\"operation\">\n            <h2>操作说明</h2>\n            <p>1. 访问官网选择合适的套餐进行订阅。<br>2. 完成支付后激活账号。<br>3. 下载客户端并登录账号。<br>4. 连接加速节点，即可享受高速网络服务。</p>\n        </section>\n        <section id=\"plans\">\n            <h2>套餐选择与对比</h2>\n            {{PLANS_HTML}}\n        </section>\n        <section>\n            <h2>用户评价</h2>\n            {{CLIENTS_HTML}}\n        </section>\n        <section id=\"faq\" class=\"faq\">\n            <h2>常见问题 FAQ</h2>\n            <details>\n                <summary>44F网络是什么？</summary>\n                <p>44F网络是一款提供高速网络加速和流媒体解锁的服务，帮助用户提升网络速度并畅享全球内容。</p>\n            </details>\n            <details>\n                <summary>如何选择套餐？</summary>\n                <p>根据您的使用场景、设备数量和流量需求选择对应版本。</p>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <p>支持多台设备同时在线连接，具体以套餐配置为准。</p>\n            </details>\n            <details>\n                <summary>如何下载客户端？</summary>\n                <p>在官网下载页面获取官方客户端，操作简便。</p>\n            </details>\n            <details>\n                <summary>售后服务支持如何？</summary>\n                <p>旗舰版及以上套餐提供优先客服支持。</p>\n            </details>\n        </section>\n    </main>\n    <footer>\n        <p>© 2024 44F网络 版权所有 | <a href=\"#\">官网</a></p>\n    </footer>\n\n",
+          "hash": "9b97cc88c5239238ed3e6a1816924db93eed5fafe9843c3d084d343da3af07e6",
+          "seo": {
+            "title": "44F网络 - 高速VPN加速器 机场订阅客户端下载",
+            "keywords": "44F网络, 加速器, 机场订阅, 客户端下载, VPN, 网络加速, 官网下载",
+            "description": "44F网络是专业的网络加速服务，提供高速VPN线路和流媒体解锁支持。多种套餐可选，立即下载客户端开启加速之旅。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fsyxs.cn",
+    "host": "b.fsyxs.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "fsyxs.cn",
+      "url": "https://fsyxs.cn/",
+      "label": "矢矧网络",
+      "apex": "fsyxs.cn",
+      "kind": null,
+      "identity": "wtpbihbpe/page-320d2c1ee7dea0d608de329b"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "bf3181f870e991d623348b341af2e748967d28cee24f2565f42ee3973497d1ce",
+    "sitemap.xml": "1e09d4685b053923b54192ba85cac46d7caeb2ec294251ff6dd55786dbdb4d5d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "316eb932d278ba4b1ec4b3271ab870fc342839eae40a24517fc389b6a84be73f",
+    "robots.txt": "cdd645c89febb11bc7c752f1ca5249aab3b5b539c83a5c402db0c61c71a816ec",
+    "b0451d90f8ace0ddc0ee0c5b734ea447.txt": "a02e9ddff770be94a3afdaae1e22f24f33cc06f2d135511685c2086d38e0e768"
+  },
+  "revision": "0d72c6e69c3c9d542147c17ff8255d2b3f4ffa89823a315bf481f5dab14c2a67"
+}
